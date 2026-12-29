@@ -27,7 +27,7 @@
   <div class="texto">
     <h1>¿Cuánto ganó tu negocio este mes?</h1>
     <p>GanaClaro lo calcula con lo que vas anotando: cada venta, cada gasto y cada cliente que te debe. Sin fórmulas y sin internet.</p>
-    <a class="boton" href="#precio">Comprar por US$19,99</a>
+    <p class="acciones"><a class="boton" href="#precio">Comprar por US$19,99</a> <a class="boton-wa" href="https://wa.me/593998386074?text=Hola%2C%20tengo%20una%20duda%20sobre%20GanaClaro" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>Preguntar por WhatsApp</a></p>
     <p class="nota">Un solo pago. Garantía de 7 días. Para computadoras con Windows 10 u 11.</p>
     <p class="nota"><a href="descargar.html">¿Ya compraste? Descargar la aplicación</a></p>
   </div>
@@ -37,6 +37,27 @@
     <div class="total"><dt>Ganaste</dt><dd>$4.400</dd></div>
     <p>Cifras de ejemplo de un negocio ficticio.</p>
   </dl>
+</section>
+
+<section class="video" aria-labelledby="t-video">
+  <h2 id="t-video">Mira qué hace y si es para tu negocio</h2>
+  <video controls preload="none" playsinline poster="img/video-portada.webp" width="1920" height="1080">
+    <source src="video-ventas.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section class="quien" aria-labelledby="t-quien">
+  <h2 id="t-quien">Para quién es GanaClaro</h2>
+  <p>Para quien maneja su propio negocio, solo o con pocas personas, y hoy lleva las cuentas en un cuaderno, en el celular o en la cabeza.</p>
+  <dl>
+    <div><dt>Tienda, minimarket o ferretería</dt><dd>Sabes cuánto queda después de pagar mercadería, arriendo y sueldos.</dd></div>
+    <div><dt>Venta por pedido o por catálogo</dt><dd>Anotas quién te debe, cuánto y desde cuándo.</dd></div>
+    <div><dt>Taller o servicio técnico</dt><dd>Registras anticipos y abonos, y ves lo que falta cobrar en cada trabajo.</dd></div>
+    <div><dt>Peluquería, barbería o estética</dt><dd>Ves qué días y qué gastos pesan más en tu mes.</dd></div>
+    <div><dt>Local de comida o panadería</dt><dd>Calculas cuánto necesitas vender para no perder.</dd></div>
+    <div><dt>Consultorio u oficio independiente</dt><dd>Sacas un reporte ordenado para tu contador.</dd></div>
+  </dl>
+  <p class="no"><b>No es para ti</b> si solo usas celular o Mac, si necesitas emitir facturas o si varias personas deben anotar desde distintas computadoras.</p>
 </section>
 
 <figure class="pantalla">
@@ -91,6 +112,7 @@
     <span>Pago único, sin mensualidad</span>
     <span>Garantía de 7 días</span>
     <button type="button" class="boton" id="pagar">Comprar GanaClaro</button>
+    <a class="boton-wa" href="https://wa.me/593998386074?text=Hola%2C%20tengo%20una%20duda%20sobre%20GanaClaro" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>Tengo una duda</a>
     <p id="aviso-pago" role="status"></p>
     <a href="descargar.html">¿Ya compraste? Descargar la aplicación</a>
   </div>
@@ -110,8 +132,9 @@
   <details><summary>¿Sirve para declarar impuestos o facturar?</summary><p>No emite facturas ni hace declaraciones. Ordena tus cuentas y te da reportes.</p></details>
   <details><summary>¿En cuántas computadoras puedo usarlo?</summary><p>En una. Cada compra trae una clave para una sola computadora. Si cambias de equipo, escríbenos y la liberamos.</p></details>
   <details><summary>¿Cómo recibo el programa?</summary><p>Al pagar ves tu clave en la pantalla y te llega por correo. Con ella descargas el programa, la guía, el video y los bonos.</p></details>
-  <details><summary>¿Y si no me sirve?</summary><p>Tienes 7 días para pedir la devolución escribiendo a info@innovatesolutionsmkt.com. Te devolvemos el dinero y la clave deja de funcionar.</p></details>
+  <details><summary>¿Y si no me sirve?</summary><p>Tienes 7 días para pedir la devolución escribiendo a info@innovatesolutionsmkt.com o por WhatsApp al +593 99 838 6074. Te devolvemos el dinero y la clave deja de funcionar.</p></details>
   <details><summary>¿Puedo revenderlo?</summary><p>No. La compra es para usarlo en tu negocio.</p></details>
+  <p class="acciones">¿Otra pregunta? <a class="boton-wa" href="https://wa.me/593998386074?text=Hola%2C%20tengo%20una%20duda%20sobre%20GanaClaro" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>Escríbenos por WhatsApp</a></p>
 </section>
 </main>
 
@@ -133,5 +156,6 @@
 
 <script src="config.js"></script>
 <script src="sitio.js"></script>
+<a class="wa" href="https://wa.me/593998386074?text=Hola%2C%20tengo%20una%20duda%20sobre%20GanaClaro" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg></a>
 </body>
 </html>

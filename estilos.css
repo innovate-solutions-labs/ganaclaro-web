@@ -72,3 +72,20 @@ footer a{margin-right:14px}
 .entrega form button:not(.boton),#copiar{background:#fff;color:var(--noche);border:1px solid var(--linea);border-radius:10px;padding:13px;font:600 1rem Texto,sans-serif;text-align:left;cursor:pointer}
 .entrega h2{margin:18px 0 0;font-size:1.2rem}
 .clave{font:700 1.35rem Consolas,monospace;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:16px;text-align:center;overflow-wrap:anywhere;user-select:all}
+
+/* Video, para quién es y WhatsApp */
+.video{padding:8px 0 56px;text-align:center}
+.video video{width:100%;height:auto;aspect-ratio:16/9;background:var(--noche);border-radius:14px;box-shadow:0 22px 50px -30px #0b2f2b80}
+.quien{padding:0 0 64px}
+.quien>p{max-width:44em}
+.quien dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:40px;margin:24px 0}
+.quien dl div{border-top:2px solid var(--noche);padding:14px 0 22px}
+.quien dt{font:700 1.25rem/1.25 Display,sans-serif}
+.quien dd{margin:6px 0 0}
+.quien .no{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:14px 18px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.boton-wa{display:inline-flex;gap:9px;align-items:center;border:2px solid #128c4a;border-radius:10px;padding:12px 18px;color:#0b5c30;background:#fff;font:600 1rem Texto,sans-serif;text-decoration:none}
+.boton-wa svg{width:22px;height:22px;color:#128c4a}
+.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#128c4a;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px #0005;z-index:4}
+.wa svg{width:34px;height:34px}
+body:has(.cookies:not([hidden])) .wa,body:has(.iphone:not([hidden])) .wa{display:none}
