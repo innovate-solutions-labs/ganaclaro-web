@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GanaClaro: sabe cuánto gana tu negocio cada mes</title>
+<meta name="description" content="Programa para Windows que lleva ingresos, gastos, cobros y flujo de caja de tu negocio. Sin internet y con un solo pago.">
+<meta name="theme-color" content="#0b2f2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GanaClaro">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra">
+  <img src="img/logo.png" alt="GanaClaro" width="160" height="39">
+  <div>
+    <button type="button" class="instalar" id="instalar" hidden>Instalar app</button>
+    <a class="boton chico comprar" href="#precio">Comprar</a>
+  </div>
+</header>
+
+<main>
+<section class="portada">
+  <div class="texto">
+    <h1>¿Cuánto ganó tu negocio este mes?</h1>
+    <p>GanaClaro lo calcula con lo que vas anotando: cada venta, cada gasto y cada cliente que te debe. Sin fórmulas y sin internet.</p>
+    <a class="boton" href="#precio">Comprar por US$19,99</a>
+    <p class="nota">Un solo pago. Para computadoras con Windows 10 u 11.</p>
+  </div>
+  <dl class="cuenta" aria-label="Ejemplo de un mes">
+    <div><dt>Entró</dt><dd>$7.430</dd></div>
+    <div class="resta"><dt>Salió</dt><dd>$3.030</dd></div>
+    <div class="total"><dt>Ganaste</dt><dd>$4.400</dd></div>
+    <p>Cifras de ejemplo de un negocio ficticio.</p>
+  </dl>
+</section>
+
+<figure class="pantalla">
+  <img src="img/inicio.webp" alt="Pantalla de inicio de GanaClaro con saldo, ingresos, gastos y ganancia del mes" width="1366" height="850">
+</figure>
+
+<section class="parte">
+  <div>
+    <h2>Deja de olvidar quién te debe</h2>
+    <p>Anota lo que fías con su fecha. GanaClaro marca lo vencido y lo que vence esta semana, y cuando te abonan, el ingreso se registra solo.</p>
+  </div>
+  <img src="img/cobrar.webp" alt="Lista de cuentas por cobrar con estados vencida, vence pronto y al día" width="1366" height="850" loading="lazy">
+</section>
+
+<section class="parte invertida">
+  <div>
+    <h2>Mira si te va a alcanzar</h2>
+    <p>El flujo de caja junta lo que ya tienes con lo que vas a cobrar y pagar en los próximos 30, 60 o 90 días.</p>
+  </div>
+  <img src="img/flujo.webp" alt="Pantalla de flujo de caja" width="1366" height="850" loading="lazy">
+</section>
+
+<section class="parte">
+  <div>
+    <h2>Reportes para ti o tu contador</h2>
+    <p>Estado de resultados, gastos por categoría y comparación de 12 meses. Guárdalos en PDF o pásalos a Excel.</p>
+  </div>
+  <img src="img/reportes.webp" alt="Pantalla de reportes" width="1366" height="850" loading="lazy">
+</section>
+
+<section class="precio" id="precio">
+  <div>
+    <h2>Lo que recibes</h2>
+    <ul>
+      <li>Programa GanaClaro para Windows</li>
+      <li>Punto de equilibrio y simulador de precios</li>
+      <li>Presupuesto, metas y respaldo para pasar a otra computadora</li>
+      <li>Guía de uso en PDF y video de instalación</li>
+      <li>Bono: Plan de 30 días para ordenar tus cuentas</li>
+      <li>Bono: Precios que sí dejan ganancia</li>
+      <li>Bono: Cobra sin pelear</li>
+    </ul>
+  </div>
+  <div class="pago">
+    <strong>US$19,99</strong>
+    <span>Pago único, sin mensualidad</span>
+    <button type="button" class="boton" id="pagar">Comprar GanaClaro</button>
+    <p id="aviso-pago" role="status"></p>
+  </div>
+</section>
+
+<section class="dudas">
+  <h2>Preguntas antes de comprar</h2>
+  <details><summary>¿Funciona en el celular o en Mac?</summary><p>No. Es un programa para computadoras con Windows 10 u 11 de 64 bits.</p></details>
+  <details><summary>¿Necesito internet?</summary><p>Solo para descargarlo. Después funciona sin conexión.</p></details>
+  <details><summary>¿Dónde quedan mis datos?</summary><p>En tu computadora. No se suben a ningún servidor, así que te conviene guardar un respaldo cada semana.</p></details>
+  <details><summary>Windows me muestra un aviso al instalarlo</summary><p>Puede aparecer porque el instalador no tiene firma digital. Pulsa «Más información» y luego «Ejecutar de todas formas».</p></details>
+  <details><summary>¿Sirve para declarar impuestos o facturar?</summary><p>No emite facturas ni hace declaraciones. Ordena tus cuentas y te da reportes.</p></details>
+  <details><summary>¿Puedo revenderlo?</summary><p>No. La compra es para usarlo en tu negocio.</p></details>
+</section>
+</main>
+
+<footer>
+  <p>GanaClaro, de Innovate Solutions Group. Ayuda: <a href="mailto:info@innovatesolutionsmkt.com">info@innovatesolutionsmkt.com</a></p>
+  <p><a href="privacidad.html">Privacidad</a> <a href="terminos.html">Términos de uso</a></p>
+</footer>
+
+<div class="cookies" id="cookies" hidden>
+  <p>Usamos cookies de Meta para saber si nuestros anuncios funcionan. <a href="privacidad.html">Ver detalle</a></p>
+  <button type="button" id="rechazar">Rechazar</button>
+  <button type="button" id="aceptar">Aceptar</button>
+</div>
+
+<div class="iphone" id="iphone" hidden>
+  <p>En iPhone: toca Compartir y luego «Agregar a inicio».</p>
+  <button type="button" id="cerrar-iphone">Entendido</button>
+</div>
+
+<script src="config.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
