@@ -34,7 +34,7 @@
   });
 
   // Botón "Instalar app"
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
   const boton = $('instalar');
   if (!boton) return;
   const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone;

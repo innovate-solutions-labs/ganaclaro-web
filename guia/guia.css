@@ -1,0 +1,23 @@
+#guia{width:min(980px,100% - 32px);margin:0 auto;padding:12px 0 60px}
+#guia h1{font-size:clamp(2rem,5vw,3rem)}
+.lista{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--linea)}
+.lista a{display:grid;grid-template-columns:2.4em 1fr auto;gap:12px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--linea);text-decoration:none;color:var(--noche)}
+.lista b{font:700 1.4rem Display,sans-serif;color:var(--verde)}
+.lista strong{display:block;font-size:1.1rem}
+.lista small{color:var(--verde);font-weight:600}
+.modos{display:flex;gap:8px;margin:0 0 14px}
+.modos button,.mandos button{font:600 .95rem Texto,sans-serif;border:1px solid var(--noche);background:#fff;color:var(--noche);border-radius:10px;padding:9px 18px;cursor:pointer}
+.modos button[aria-pressed=true]{background:var(--noche);color:#fff}
+.texto-paso{min-height:4.8em;margin:14px 0;font-size:1.12rem}
+.escena{position:relative;aspect-ratio:1366/850;overflow:hidden;border-radius:12px;background:var(--noche);border:1px solid var(--linea)}
+.plano{position:absolute;inset:0;transform-origin:0 0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.plano img{width:100%;height:100%;display:block}
+.blanco{position:absolute;border:3px solid var(--ambar);border-radius:8px;background:none;padding:0;box-shadow:0 0 0 0 #f2a93b99;animation:latido 1.4s infinite;cursor:pointer}
+@keyframes latido{70%{box-shadow:0 0 0 14px #f2a93b00}100%{box-shadow:0 0 0 0 #f2a93b00}}
+.cursor{position:absolute;width:26px;height:26px;left:50%;top:60%;pointer-events:none;transition:left .9s ease,top .9s ease;filter:drop-shadow(0 2px 3px #0008);z-index:2}
+.mandos{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.mandos span{margin-left:auto;font-variant-numeric:tabular-nums}
+.mandos button:disabled{opacity:.35;cursor:default}
+.barrita{height:5px;background:var(--linea);border-radius:5px;margin:0 0 14px}
+.barrita i{display:block;height:100%;background:var(--menta);border-radius:5px;transition:width .4s}
+@media (prefers-reduced-motion:reduce){.plano,.cursor{transition:none}.blanco{animation:none}}
