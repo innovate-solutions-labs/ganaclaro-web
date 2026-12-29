@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descargar la aplicación | GanaClaro</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0b2f2b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="stylesheet" href="estilos.css"></head>
+<body><header class="barra"><a href="./"><img src="img/logo.png" alt="GanaClaro" width="160" height="39"></a><div><button type="button" class="instalar" id="instalar" hidden>Instalar app</button></div></header>
+<main class="entrega">
+<h1>Descargar la aplicación</h1>
+<p>Pega la clave que recibiste con tu compra y elige qué descargar. Instala GanaClaro en la computadora donde lo vas a usar.</p>
+<form method="post" action="https://licencia.innovatesolutionsmkt.com/descarga">
+  <label for="clave">Tu clave de licencia</label>
+  <input id="clave" name="clave" required autocomplete="off" spellcheck="false" placeholder="GC-XXXXX-XXXXX-XXXXX">
+  <button class="boton" name="archivo" value="programa">Descargar GanaClaro para Windows (100 MB)</button>
+  <h2>Guía y bonos</h2>
+  <button name="archivo" value="guia">Guía de uso en PDF</button>
+  <button name="archivo" value="video">Video tutorial</button>
+  <button name="archivo" value="plan">Bono: Plan de 30 días para ordenar tus cuentas</button>
+  <button name="archivo" value="precios">Bono: Precios que sí dejan ganancia</button>
+  <button name="archivo" value="cobra">Bono: Cobra sin pelear</button>
+</form>
+<p><a href="guia/">Ver la guía animada paso a paso</a></p>
+<p>Ayuda: <a href="mailto:info@innovatesolutionsmkt.com">info@innovatesolutionsmkt.com</a></p>
+</main>
+<div class="iphone" id="iphone" hidden><p>En iPhone: toca Compartir y luego «Agregar a inicio».</p><button type="button" id="cerrar-iphone">Entendido</button></div>
+<script src="config.js"></script><script src="sitio.js"></script>
+<script>try { document.getElementById('clave').value = sessionStorage.getItem('clave') || ''; } catch {}</script>
+</body></html>

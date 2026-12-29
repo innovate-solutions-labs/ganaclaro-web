@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gracias por tu compra | GanaClaro</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0b2f2b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="stylesheet" href="estilos.css"></head>
+<body><header class="barra"><a href="./"><img src="img/logo.png" alt="GanaClaro" width="160" height="39"></a><div><button type="button" class="instalar" id="instalar" hidden>Instalar app</button></div></header>
+<main class="entrega">
+<h1 id="titulo">Preparando tu clave…</h1>
+<p id="estado" role="status">Estamos confirmando tu pago. Tarda unos segundos; no cierres esta página.</p>
+<div id="listo" hidden>
+  <p>Cópiala y guárdala. También te la enviamos por correo.</p>
+  <p class="clave" id="clave"></p>
+  <p><button type="button" id="copiar">Copiar clave</button></p>
+  <p><a class="boton" href="descargar.html">Descargar la aplicación</a></p>
+</div>
+<p>Ayuda: <a href="mailto:info@innovatesolutionsmkt.com">info@innovatesolutionsmkt.com</a></p>
+</main>
+<div class="iphone" id="iphone" hidden><p>En iPhone: toca Compartir y luego «Agregar a inicio».</p><button type="button" id="cerrar-iphone">Entendido</button></div>
+<script>
+// El dato del pago se saca de la dirección antes de cargar nada más
+const q = new URLSearchParams(location.search);
+window.PAGO = { id: q.get('payment') || sessionStorage.getItem('pago') || '', estado: q.get('status') || '' };
+if (q.get('payment')) { sessionStorage.setItem('pago', q.get('payment')); history.replaceState(null, '', location.pathname); }
+</script>
+<script src="config.js"></script><script src="sitio.js"></script><script src="gracias.js"></script>
+</body></html>

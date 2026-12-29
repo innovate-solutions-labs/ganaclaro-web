@@ -1,6 +1,6 @@
-// Pegar aquí el enlace de pago de Whop cuando exista la cuenta.
 window.GANACLARO = {
-  enlacePago: '',
+  plan: 'plan_nBm3DD8DrzdZH',
+  servidor: 'https://licencia.innovatesolutionsmkt.com',
   pixel: '1202267995550872',
   dominio: 'ganaclaro.innovatesolutionsmkt.com'
 };

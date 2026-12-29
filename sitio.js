@@ -27,10 +27,39 @@
   $('aceptar')?.addEventListener('click', () => { anotar('si'); $('cookies').hidden = true; cargarPixel(); });
   $('rechazar')?.addEventListener('click', () => { anotar('no'); $('cookies').hidden = true; });
 
+  // Cobro de Whop dentro de la página: solo se carga cuando alguien quiere comprar.
+  let pago;
   $('pagar')?.addEventListener('click', () => {
-    if (!cfg.enlacePago) { $('aviso-pago').textContent = 'El pago todavía no está activo.'; return; }
+    if (pago) { $('checkout').scrollIntoView({ behavior: 'smooth' }); return; }
     if (window.fbq) fbq('track', 'InitiateCheckout', { value: 19.99, currency: 'USD' });
-    setTimeout(() => { location.href = cfg.enlacePago; }, 300);
+    const aviso = $('aviso-pago');
+    aviso.textContent = 'Abriendo el pago seguro…';
+    pago = document.createElement('script');
+    pago.src = 'https://cdn.whop.com/elements/amber/elements.js';
+    pago.setAttribute('data-whop-elements', '');
+    const fallo = () => {
+      aviso.textContent = '';
+      const a = document.createElement('a');
+      a.href = 'https://whop.com/checkout/' + cfg.plan;
+      a.textContent = 'Paga en la página segura de Whop';
+      aviso.append(a);
+    };
+    pago.onerror = fallo;
+    pago.onload = () => {
+      try {
+        const gracias = location.origin + '/gracias.html';
+        const checkout = window.WhopElements({ locale: 'es', appearance: { theme: { appearance: 'light' } } }).checkout.create({
+          plan: cfg.plan,
+          returnUrl: gracias,
+          onComplete: (c) => { if (c.result === 'payment') location.href = gracias + '?status=succeeded&payment=' + encodeURIComponent(c.paymentId); }
+        });
+        $('caja-pago').hidden = false;
+        checkout.create('checkout').mount('#checkout');
+        aviso.textContent = '';
+        $('caja-pago').scrollIntoView({ behavior: 'smooth' });
+      } catch (e) { console.warn(e); fallo(); }
+    };
+    document.head.appendChild(pago);
   });
 
   // Botón "Instalar app"
